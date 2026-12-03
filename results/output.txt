@@ -1,0 +1,12 @@
+Cloudlet 0 assigned to VM 0
+Cloudlet 1 assigned to VM 1
+Cloudlet 2 assigned to VM 2
+Cloudlet 3 assigned to VM 3
+Cloudlet 4 assigned to VM 0
+Cloudlet 5 assigned to VM 1
+Cloudlet 6 assigned to VM 2
+Cloudlet 7 assigned to VM 3
+
+SIMULATION RESULTS
+
+CloudSim Simulation Completed!
